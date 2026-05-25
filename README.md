@@ -5,7 +5,7 @@
 - After creating virtual enivronment, import the requirements.txt packages
 - To view the webcam run "python realtime_detection.py"
 
-  ## Key things to look out for
+## Key things to look out for
   - Make sure your dataset splits in even quantity for any feature you use.
   - Incase the split is uneven try adding class weights, this can help with the class imbalance issue.
   - Also try shuffling your dataset so the model doesn't learn repetitive patterns.
